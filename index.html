@@ -2,7 +2,7 @@
 layout: layout.html
 homePage: true
 ---
-<h1 style="display: none;">FrostKiwi's Secrets</h1>
+<h1 style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap;">FrostKiwi's Secrets</h1>
 {% for post in collections.post | reverse %}
 	{% if not post.data.wip %}
 		<a href="{{ post.url }}">
